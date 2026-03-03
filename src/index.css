@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+#loginBG {
+  background-image: url("https://png.pngtree.com/background/20250206/original/pngtree-aesthetic-harmony-pink-rose-flowers-intertwined-with-a-captivating-book-stunning-picture-image_15810133.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100vh;
+}
+#box{
+    width: 330px;
+    height: 450px;
+    border: 1px,solid,whitesmoke;
+    box-shadow: 0 4px 10px black;
+   
+}
+
+#box2{
+    width: 450px;
+    height: 450px;
+    border: 1px,solid,whitesmoke;
+    box-shadow: 0 4px 10px black;
+    background-color: black;
+}
+
+.profilePicholder {
+  position: relative;
+}
+.profilePic {
+   position: absolute;
+    border: white solid 2px ;
+    border-radius: 50%;
+    width: 130px;
+    height: 130px;
+    margin-top: -55px;
+    margin-left: 60px;
+}
+.profilePic img{
+    margin-left: 8px;
+    margin-top: 8px;
+}
